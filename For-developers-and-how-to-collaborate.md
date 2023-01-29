@@ -7,10 +7,10 @@
 - [ ] [Install Node.js](https://nodejs.org/en/download/)
 - [ ] [Install npm](https://www.npmjs.com/get-npm)
 - [ ] [Install git](https://git-scm.com/downloads)
-(If you are on Windows, you can use [Git Bash](https://gitforwindows.org/) instead of the default command prompt)
-- Alternativley you can install node and npm using nvm
+(If you are on Windows, you can use [Git Bash](https://gitforwindows.org/) instead of the default command prompt this is recommended)
+- Alternatively you can install node and npm using nvm
   - Windows: [nvm-windows](https://github.com/coreybutler/nvm-windows)
-  - Linux And Mac: [nvm](Ohttps://github.com/nvm-sh/nvm)
+  - Linux And Mac: [nvm](https://github.com/nvm-sh/nvm)
 
 ### Setup
 
@@ -31,7 +31,7 @@
     ```bash
         npm start
     ```
-To chnage the website looks:
+To change the website looks:
  - [ ] Git clone the ruby-static repository using
     ```bash
         git clone https://github.com/ruby-network/ruby-static
@@ -54,7 +54,7 @@ To chnage the website looks:
     ```bash
         npm start
     ```
-    Any chnages you make to the ruby-static directory will be reflected in the website automatically as long as the project is running
+    Any changes you make to the ruby-static directory will be reflected in the website automatically as long as the project is running
 - [ ] Open the browser and go to http://localhost:8080
 
 When you are done making changes:
@@ -84,7 +84,7 @@ After this you can commit and push your changes to the ruby repository
 - [ ] Make your changes
 - [ ] Commit and push your changes to your fork
 - [ ] Make a pull request to the ruby repository and or the ruby-static repository
-- [ ] Remeber to follow contribution guidelines and code of conduct
+- [ ] Remember to follow contribution guidelines and code of conduct
 
 The developers section has some information for contributors as well, but it is not necessary to follow it if you are not a developer.
 
